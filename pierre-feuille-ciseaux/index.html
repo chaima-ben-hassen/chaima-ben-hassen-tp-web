@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre - Feuille - Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="game-container">
+
+        <h1>Pierre - Feuille - Ciseaux</h1>
+
+        <p class="description">
+            Choisissez votre option et jouez contre l'ordinateur !
+        </p>
+
+        <h2>Choisissez votre geste :</h2>
+
+        <div class="choices">
+            <button class="choice" data-choice="pierre">🪨 Pierre</button>
+            <button class="choice" data-choice="feuille">📄 Feuille</button>
+            <button class="choice" data-choice="ciseaux">✂️ Ciseaux</button>
+        </div>
+
+        <section class="results">
+            <p>Votre choix : <span id="player-choice">-</span></p>
+            <p>Choix de l'ordinateur : <span id="computer-choice">-</span></p>
+
+            <h2 id="result">Faites votre choix pour commencer !</h2>
+        </section>
+
+        <section class="score">
+            <h2>Score</h2>
+            <p>Joueur : <span id="player-score">0</span></p>
+            <p>Ordinateur : <span id="computer-score">0</span></p>
+            <p>Égalités : <span id="draw-score">0</span></p>
+        </section>
+
+        <button id="reset-button">Recommencer</button>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
